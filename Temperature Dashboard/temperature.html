@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Temperature Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>Temperature Converter</h1>
+
+    <!-- Container for single temperature conversion -->
+    <div id="converter-container">
+        <div class="button-row">
+            <button onclick="handleCtoF()">Celsius → Fahrenheit</button>
+            <button onclick="handleFtoC()">Fahrenheit → Celsius</button>
+        </div>
+
+        <!-- Result will show here -->
+        <p id="result"></p>
+
+        <!-- Thermometer -->
+        <div id="thermometer">
+            <div id="fill"></div>
+            <div id="temp-label"></div>
+        </div>
+    </div>
+
+
+    <!-- Container for conversion table -->
+    <div id="table-container-wrapper">
+        <h2>Conversion Table (0 to 100 °C)</h2>
+        <button onclick="generateTable()">Generate Table</button>
+        <div id="table-container"></div>
+    </div>
+
+    <!-- Link to JavaScript -->
+    <script src="temperature.js"></script>
+</body>
+
+</html>
